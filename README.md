@@ -6,8 +6,8 @@ This project intentionally uses **React class components** to demonstrate unders
 
 ## 🚀 Live Demo
 
-👉 **Netlify Deployment:** _Link to Add_
-👉 **GitHub Repository:** _Link to Add_
+👉 **Netlify Deployment:** https://ahish-classy-weather.netlify.app/
+👉 **GitHub Repository:** https://github.com/T-Ahish/classy-weather
 
 ## 🎯 Features
 
